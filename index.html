@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ZAZU is Kano's finest Asian Fusion and Continental restaurant. International chefs, hanging gardens, candle-lit nights. Two locations." />
+  <meta property="og:title" content="ZAZU · Where Flavours Meet Culture | Kano" />
+  <meta property="og:description" content="An evening at ZAZU is one worth remembering. Asian Fusion, Continental, Italian, Mediterranean and Japanese cuisine in Kano." />
+  <title>ZAZU · Where Flavours Meet Culture | Kano</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="apple-touch-icon" href="assets/logo.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..600,0..100&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ TOP BAR ============ -->
+  <div class="topbar">
+    <div class="topbar__inner">
+      <span class="topbar__item"><span class="topbar__dot"></span>Open daily · 1PM until late</span>
+      <span class="topbar__sep"></span>
+      <span class="topbar__item"><a href="tel:+2348066543386">Reservations · +234 806 654 3386</a></span>
+      <span class="topbar__sep topbar__sep--mobile-hide"></span>
+      <span class="topbar__item topbar__item--mobile-hide">Two locations · Kano</span>
+    </div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand" aria-label="ZAZU home">
+        <span class="brand">ZAZU</span>
+        <span class="brand__sub">Asian Fusion · Continental · Kano</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#story">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#atmosphere">Atmosphere</a>
+        <a href="#locations">Locations</a>
+      </nav>
+
+      <a href="https://wa.me/2348066543386" target="_blank" rel="noopener" class="btn btn--gold nav__cta">Reserve a Table</a>
+
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" id="navToggle">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav__mobile" id="navMobile" hidden>
+      <a href="#story">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#atmosphere">Atmosphere</a>
+      <a href="#locations">Locations</a>
+      <a href="https://wa.me/2348066543386" target="_blank" rel="noopener" class="btn btn--gold">Reserve a Table</a>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__media">
+      <video
+        autoplay muted loop playsinline
+        preload="metadata"
+        poster="assets/05_hero-entrance.jpg"
+        aria-label="ZAZU atmosphere"
+      >
+        <source src="assets/hero-video.mp4" type="video/mp4" />
+        <img src="assets/05_hero-entrance.jpg" alt="ZAZU restaurant entrance at twilight, illuminated archway flanked by snake plants" />
+      </video>
+    </div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__vignette" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <div class="hero__eyebrow reveal" data-rev="up">
+        <span class="hero__eyebrow-line"></span>
+        <span>Established · Kano</span>
+        <span class="hero__eyebrow-dot">·</span>
+        <span>Two Locations</span>
+      </div>
+
+      <h1 class="hero__title reveal" data-rev="up" data-rev-delay="120">
+        Where Flavours<br/>
+        Meet <em class="serif-em">Culture</em>
+      </h1>
+
+      <p class="hero__lede reveal" data-rev="up" data-rev-delay="240">
+        Asian Fusion · Continental · Italian · Mediterranean · Japanese
+      </p>
+
+      <div class="hero__cta reveal" data-rev="up" data-rev-delay="360">
+        <a href="#menu" class="btn btn--gold">
+          <span>Explore the Menu</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="https://wa.me/2348066543386" target="_blank" rel="noopener" class="btn btn--ghost">Reserve a Table</a>
+      </div>
+    </div>
+
+    <aside class="hero__rating reveal" data-rev="fade" data-rev-delay="600">
+      <span class="hero__rating-num">4.3</span>
+      <span class="hero__rating-stars">★★★★★</span>
+      <span class="hero__rating-count">308 Google Reviews</span>
+    </aside>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span class="hero__scroll-text">Scroll</span>
+      <span class="hero__scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ============ TICKER ============ -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>Asian Fusion</span><i class="ticker__dot"></i>
+      <span>Continental</span><i class="ticker__dot"></i>
+      <span>International Chefs</span><i class="ticker__dot"></i>
+      <span>4.3 ★ Google Rating</span><i class="ticker__dot"></i>
+      <span>Kano's Finest Dining</span><i class="ticker__dot"></i>
+      <span>Open Until 3AM Weekends</span><i class="ticker__dot"></i>
+      <span>Two Locations</span><i class="ticker__dot"></i>
+      <span>Asian Fusion</span><i class="ticker__dot"></i>
+      <span>Continental</span><i class="ticker__dot"></i>
+      <span>International Chefs</span><i class="ticker__dot"></i>
+      <span>4.3 ★ Google Rating</span><i class="ticker__dot"></i>
+      <span>Kano's Finest Dining</span><i class="ticker__dot"></i>
+      <span>Open Until 3AM Weekends</span><i class="ticker__dot"></i>
+      <span>Two Locations</span><i class="ticker__dot"></i>
+    </div>
+  </div>
+
+  <!-- ============ STORY ============ -->
+  <section class="story" id="story">
+    <div class="story__grid">
+
+      <figure class="story__image reveal" data-rev="reveal">
+        <video
+          autoplay muted loop playsinline
+          preload="metadata"
+          poster="assets/cocktail-logo.jpg"
+          aria-label="ZAZU dining moments"
+        >
+          <source src="assets/story-video.mp4" type="video/mp4" />
+          <img src="assets/cocktail-logo.jpg" alt="ZAZU restaurant interior" loading="lazy" />
+        </video>
+        <figcaption>An evening at ZAZU</figcaption>
+      </figure>
+
+      <div class="story__copy">
+        <span class="eyebrow reveal" data-rev="up">Our Story</span>
+
+        <blockquote class="story__quote reveal" data-rev="up" data-rev-delay="80">
+          A culinary haven nestled<br/>
+          in the heart of <em class="serif-em">Kano</em>.
+        </blockquote>
+
+        <div class="gold-rule reveal" data-rev="line"></div>
+
+        <p class="story__body reveal" data-rev="up" data-rev-delay="160">
+          ZAZU is built around a quiet idea: that an evening out should feel like a small ceremony.
+          Our serene, nature-inspired rooms transport you the moment you arrive, while international chefs
+          plate dishes with the same care you'd find in Tokyo, Milan or Bangkok.
+        </p>
+
+        <p class="story__body reveal" data-rev="up" data-rev-delay="240">
+          From hand-rolled sushi and slow-glazed teriyaki to wood-fired pizza and signature mocktails,
+          every plate is built from scratch, and every guest is welcomed like family.
+        </p>
+
+        <ul class="story__tags reveal" data-rev="up" data-rev-delay="320">
+          <li>Asian Fusion</li>
+          <li>Italian</li>
+          <li>Mediterranean</li>
+          <li>Japanese</li>
+          <li>Continental</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section class="menu" id="menu">
+    <div class="menu__head">
+      <span class="eyebrow reveal" data-rev="up">What We Serve</span>
+      <h2 class="h2 reveal" data-rev="up" data-rev-delay="80">
+        A menu as<br/><em class="serif-em">bold as Kano.</em>
+      </h2>
+      <div class="gold-rule gold-rule--center reveal" data-rev="line"></div>
+      <p class="menu__lede reveal" data-rev="up" data-rev-delay="200">
+        A curated selection spanning continents, prepared fresh daily by our international kitchen.
+      </p>
+    </div>
+
+    <div class="menu__grid">
+
+      <article class="dish reveal" data-rev="up" data-rev-delay="0">
+        <div class="dish__media">
+          <img src="assets/02_food-sushi.jpg" alt="Beef teriyaki rolls with mango sheet and peanut crémeux" loading="lazy" />
+        </div>
+        <div class="dish__body">
+          <span class="dish__num">01</span>
+          <h3 class="dish__name">Asian Fusion</h3>
+          <ul class="dish__items">
+            <li>Beef Teriyaki Rolls</li>
+            <li>Signature Sushi Selection</li>
+            <li>Wok-Fried Noodles</li>
+            <li>Asian-Spiced Grills</li>
+            <li>Spring Roll Platter</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="dish reveal" data-rev="up" data-rev-delay="120">
+        <div class="dish__media">
+          <img src="assets/07_food-pizza.jpg" alt="Sizzling beef on a hot iron platter with caramelized onions and chive at ZAZU" loading="lazy" />
+        </div>
+        <div class="dish__body">
+          <span class="dish__num">02</span>
+          <h3 class="dish__name">Grills &amp; Continental</h3>
+          <ul class="dish__items">
+            <li>Sizzling Beef Sizzler</li>
+            <li>Wood-Fired Pizza</li>
+            <li>Seafood Pasta</li>
+            <li>Soy-Glazed Salmon</li>
+            <li>Ribeye Steak</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="dish reveal" data-rev="up" data-rev-delay="240">
+        <div class="dish__media">
+          <img src="assets/06_drink.jpg" alt="Blue Lagoon mocktail with lime garnish at ZAZU bar" loading="lazy" />
+        </div>
+        <div class="dish__body">
+          <span class="dish__num">03</span>
+          <h3 class="dish__name">Bar &amp; Mocktails</h3>
+          <ul class="dish__items">
+            <li>Blue Lagoon Mocktail</li>
+            <li>Sunrise Mocktail</li>
+            <li>Signature Cocktails</li>
+            <li>Premium Spirits</li>
+            <li>International Wines</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="menu__cta reveal" data-rev="up">
+      <a href="https://oddmenu.com/p/zazu-restaurant" target="_blank" rel="noopener" class="btn btn--gold">View the Full Menu</a>
+    </div>
+  </section>
+
+  <!-- ============ ATMOSPHERE ============ -->
+  <section class="atmosphere" id="atmosphere">
+    <div class="atmosphere__head">
+      <span class="eyebrow reveal" data-rev="up">The Experience</span>
+      <h2 class="h2 reveal" data-rev="up" data-rev-delay="80">
+        Soft light. Hanging gardens.<br/>
+        <em class="serif-em">A long evening ahead.</em>
+      </h2>
+    </div>
+
+    <div class="atmosphere__grid">
+      <figure class="atm-cell atm-cell--1 reveal" data-rev="reveal">
+        <img src="assets/09_ambience.jpg" alt="ZAZU dining table set with cutlery, ZAZU napkin, hanging plants overhead" loading="lazy" />
+      </figure>
+      <figure class="atm-cell atm-cell--2 reveal" data-rev="reveal" data-rev-delay="120">
+        <img src="assets/01_dining-group.jpg" alt="Guests dining at ZAZU under Edison bulbs with mocktails on a marble table" loading="lazy" />
+      </figure>
+    </div>
+
+    <blockquote class="atmosphere__pull reveal" data-rev="up">
+      <p>"Came for dinner and stayed until two. The plates, the music, the people. It felt like Lagos, brought to Kano."</p>
+      <cite>A recent guest, Google Reviews</cite>
+    </blockquote>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats">
+    <div class="stats__head">
+      <span class="eyebrow reveal" data-rev="up">Why ZAZU</span>
+      <h2 class="h2 reveal" data-rev="up" data-rev-delay="80">
+        Kano's most <em class="serif-em">loved</em> restaurant.
+      </h2>
+    </div>
+
+    <div class="stats__grid">
+      <div class="stat reveal" data-rev="up" data-rev-delay="0">
+        <span class="stat__num" data-count="4.3" data-suffix="★">0</span>
+        <span class="stat__lbl">Google Rating</span>
+      </div>
+      <div class="stat reveal" data-rev="up" data-rev-delay="80">
+        <span class="stat__num" data-count="308">0</span>
+        <span class="stat__lbl">Happy Reviews</span>
+      </div>
+      <div class="stat reveal" data-rev="up" data-rev-delay="160">
+        <span class="stat__num" data-count="2">0</span>
+        <span class="stat__lbl">Locations in Kano</span>
+      </div>
+      <div class="stat reveal" data-rev="up" data-rev-delay="240">
+        <span class="stat__num" data-count="5" data-suffix="+">0</span>
+        <span class="stat__lbl">World Cuisines</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOCATIONS ============ -->
+  <section class="locations" id="locations">
+    <div class="locations__head">
+      <span class="eyebrow reveal" data-rev="up">Find Us</span>
+      <h2 class="h2 reveal" data-rev="up" data-rev-delay="80">
+        Two locations,<br/><em class="serif-em">one experience.</em>
+      </h2>
+      <div class="gold-rule reveal" data-rev="line"></div>
+    </div>
+
+    <div class="locations__grid">
+
+      <article class="loc reveal" data-rev="up" data-rev-delay="0">
+        <span class="loc__num" aria-hidden="true">01</span>
+        <h3 class="loc__name">Sultan Road</h3>
+        <p class="loc__sub">The flagship</p>
+
+        <div class="loc__rows">
+          <div class="loc__row">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>20 Ahmadu Bello Way (Sultan Road), Kano</span>
+          </div>
+          <div class="loc__row">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 3.07 9.81a19.79 19.79 0 0 1-3.07-8.68A2 2 0 0 1 2 .95h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L6.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+2348066543386">+234 806 654 3386</a>
+          </div>
+        </div>
+
+        <div class="loc__hours">
+          <div><span>Mon to Fri</span><em>1:00 PM – 1:00 AM</em></div>
+          <div><span>Sat to Sun</span><em>1:00 PM – 3:00 AM</em></div>
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=ZAZU+20+Ahmadu+Bello+Way+Kano" target="_blank" rel="noopener" class="loc__cta">
+          Get Directions
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
+      </article>
+
+      <article class="loc reveal" data-rev="up" data-rev-delay="160">
+        <span class="loc__num" aria-hidden="true">02</span>
+        <h3 class="loc__name">Zeennoor Hotel</h3>
+        <p class="loc__sub">BUK Road branch</p>
+
+        <div class="loc__rows">
+          <div class="loc__row">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>BUK Road, inside Zeennoor Hotel, Kano</span>
+          </div>
+          <div class="loc__row">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 3.07 9.81a19.79 19.79 0 0 1-3.07-8.68A2 2 0 0 1 2 .95h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L6.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+2349032309251">+234 903 230 9251</a>
+          </div>
+        </div>
+
+        <div class="loc__hours">
+          <div><span>Mon to Fri</span><em>1:00 PM – 1:00 AM</em></div>
+          <div><span>Sat to Sun</span><em>1:00 PM – 3:00 AM</em></div>
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Zeennoor+Hotel+BUK+Road+Kano" target="_blank" rel="noopener" class="loc__cta">
+          Get Directions
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ RESERVE ============ -->
+  <section class="reserve" id="reserve">
+    <div class="reserve__inner">
+      <span class="eyebrow reveal" data-rev="up">Make a Reservation</span>
+      <h2 class="reserve__title reveal" data-rev="up" data-rev-delay="80">
+        Ready to <em class="serif-em">dine</em><br/>with us?
+      </h2>
+      <p class="reserve__sub reveal" data-rev="up" data-rev-delay="160">
+        Book your table today and treat yourself to an unforgettable evening in the heart of Kano.
+        Walk-ins welcome, reservations preferred.
+      </p>
+
+      <div class="reserve__btns reveal" data-rev="up" data-rev-delay="240">
+        <a href="https://wa.me/2348066543386" target="_blank" rel="noopener" class="btn btn--gold btn--lg">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12 22a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374A9.86 9.86 0 0 1 2.12 12c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884"/></svg>
+          Reserve via WhatsApp
+        </a>
+        <a href="tel:+2348066543386" class="btn btn--ghost btn--lg">Call to Book</a>
+      </div>
+
+      <div class="reserve__contacts reveal" data-rev="up" data-rev-delay="360">
+        <div>
+          <span class="reserve__lbl">Phone</span>
+          <a href="tel:+2348066543386" class="reserve__val">+234 806 654 3386</a>
+        </div>
+        <div>
+          <span class="reserve__lbl">Email</span>
+          <a href="mailto:zazurestaurant.ng@gmail.com" class="reserve__val">zazurestaurant.ng@gmail.com</a>
+        </div>
+        <div>
+          <span class="reserve__lbl">Instagram</span>
+          <a href="https://instagram.com/zazu.ng" target="_blank" rel="noopener" class="reserve__val">@zazu.ng</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="brand brand--lg">ZAZU</span>
+        <span class="brand__sub">Asian Fusion · Continental · Kano</span>
+      </div>
+
+      <div class="footer__socials">
+        <a href="https://instagram.com/zazu.ng" target="_blank" rel="noopener" aria-label="ZAZU on Instagram">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+        </a>
+        <a href="https://wa.me/2348066543386" target="_blank" rel="noopener" aria-label="ZAZU on WhatsApp">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12 22a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374A9.86 9.86 0 0 1 2.12 12c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884"/></svg>
+        </a>
+      </div>
+
+      <span class="footer__copy">© <span id="year">2026</span> ZAZU Restaurant · Kano, Nigeria</span>
+    </div>
+  </footer>
+
+  <!-- ============ WHATSAPP FLOAT ============ -->
+  <a href="https://wa.me/2348066543386" target="_blank" rel="noopener" class="wa" aria-label="Reserve via WhatsApp">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12 22a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374A9.86 9.86 0 0 1 2.12 12c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884"/></svg>
+    <span class="wa__pulse"></span>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
